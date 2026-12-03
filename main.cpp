@@ -8,16 +8,6 @@ void sum_pair() {
     (void)total;
 }
 
-void reverse_digits() {
-    int n = 12345;
-    int reversed = 0;
-    while (n > 0) {
-        reversed = reversed * 10 + (n % 10);
-        n /= 10;
-    }
-    (void)reversed;
-}
-
 void collect_triples() {
     std::vector<int> values;
     for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
@@ -26,23 +16,16 @@ void collect_triples() {
     (void)total;
 }
 
-void merge_text() {
-    std::string a = "quiet";
-    std::string b = "stone";
-    std::string joined = a + "_" + b;
-    (void)joined;
-}
-
 extern "C" int cedar_ember();
-extern "C" void golden_boulder();
-extern "C" void amber_crescent();
+extern "C" void noble_thicket();
+extern "C" void cedar_marble();
+extern "C" void serene_orbit();
 
 int main() {
     sum_pair();
-    reverse_digits();
     collect_triples();
-    merge_text();
-    golden_boulder();
-    amber_crescent();
+    noble_thicket();
+    cedar_marble();
+    serene_orbit();
     return cedar_ember();
 }
